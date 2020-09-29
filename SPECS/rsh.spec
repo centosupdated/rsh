@@ -3,7 +3,7 @@
 Summary: Clients for remote access commands (rsh, rlogin, rcp)
 Name: rsh
 Version: 0.17
-Release: 79%{?dist}
+Release: 80%{?dist}
 License: BSD
 Group: Applications/Internet
 
@@ -258,6 +258,9 @@ install -m644 %SOURCE10 %{buildroot}%{_unitdir}/rexec.socket
 %{_mandir}/man8/*.8*
 
 %changelog
+* Thu Jan 30 2020 Michal Ruprich <mruprich@redhat.com> - 0.17-80
+- Resolves: #1790532 - rexecd prints incorrect IP addresses with -D
+
 * Sat Apr 28 2018 Michal Ruprich <mruprich@redhat.com> - 0.17-79
 - Related: #1477207 - service and socket file directives should be under [Unit]
 
